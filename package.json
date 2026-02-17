@@ -1,0 +1,19 @@
+{
+  "name": "ad-engine",
+  "version": "0.1.0",
+  "description": "AI-powered autonomous ad campaign engine",
+  "type": "module",
+  "scripts": {
+    "dev": "node src/index.js",
+    "optimize": "node src/core/optimizer.js",
+    "generate": "node src/ai/copywriter.js",
+    "dashboard": "node src/api/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "express": "^4.18.0",
+    "google-ads-api": "^23.0.0",
+    "node-cron": "^3.0.0",
+    "openai": "^4.0.0"
+  }
+}
